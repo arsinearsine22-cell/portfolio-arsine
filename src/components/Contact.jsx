@@ -45,7 +45,7 @@ function Contact() {
             </a>
             <a className="card mail" href={WHATSAPP} target="_blank" rel="noreferrer">
               <span className="mail-label">WhatsApp</span>
-             <span className="mail-value">{WHATSAPP_NUM}</span>
+             <span className="mail-value">+261 32 59 661 38</span>
             </a>
           </div>
 
