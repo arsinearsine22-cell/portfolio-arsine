@@ -2,6 +2,8 @@ import { useState } from 'react'
 import './Contact.css'
 
 const EMAIL = 'arsinearsine22@gmail.com'
+const LINKEDIN = 'https://www.linkedin.com/in/arsine-arsine-18a860413'
+const WHATSAPP = 'https://wa.me/261325966138'
 
 function Contact() {
   const [form, setForm] = useState({ nom: '', email: '', message: '' })
@@ -36,6 +38,14 @@ function Contact() {
             <a className="card mail" href={'mailto:' + EMAIL}>
               <span className="mail-label">Email</span>
               <span className="mail-value">{EMAIL}</span>
+            </a>
+            <a className="card mail" href={LINKEDIN} target="_blank" rel="noreferrer">
+              <span className="mail-label">LinkedIn</span>
+              <span className="mail-value">Voir mon profil</span>
+            </a>
+            <a className="card mail" href={WHATSAPP} target="_blank" rel="noreferrer">
+              <span className="mail-label">WhatsApp</span>
+             <span className="mail-value">{WHATSAPP_NUM}</span>
             </a>
           </div>
 

@@ -1,9 +1,9 @@
 import { useState, useEffect } from 'react'
+import CvViewer from './CvViewer'
 import './Hero.css'
 
 const roles = [
-  'Ingénieure en génie mécanique',
-  'Spécialiste mécatronique',
+  'Ingénieure en conception mécanique',
   'Conception 3D & mise en plan',
   'Simulation par éléments finis',
 ]
@@ -37,6 +37,7 @@ function useTypewriter(words, speed = 80, pause = 1800) {
 
 function Hero() {
   const typed = useTypewriter(roles)
+  const [cv, setCv] = useState(false)
 
   return (
     <section id="hero" className="hero">
@@ -58,28 +59,33 @@ function Hero() {
           <br />
           <span className="glow">Ingénierie mécanique</span>
         </h1>
-          <a className="hero-mail" href="mailto:arsinearsine22@gmail.com">
+        <a className="hero-mail" href="mailto:arsinearsine22@gmail.com">
           arsinearsine22@gmail.com
-          </a>
+        </a>
         <div className="typing">
           <b>›</b> <span>{typed}</span>
           <span className="cursor"></span>
         </div>
 
         <p className="lead">
-          Ingénieure en génie mécanique, spécialisée en mécatronique. Calcul et
-          dimensionnement, conception 3D, simulation et mise en plan, du cahier
-          des charges au dossier de fabrication.
+          Ingénieure en conception mécanique. Calcul et dimensionnement,
+          conception 3D, simulation et mise en plan, du cahier des charges au
+          dossier de fabrication.
         </p>
 
         <div className="actions">
           <a className="btn primary" href="#projets">Voir mes projets →</a>
           <a className="btn" href="#contact">Me contacter</a>
-                    <a className="btn" href="/cv-arsine.pdf" download="CV-Arsine.pdf">
+          <button className="btn" onClick={() => setCv(true)}>
+            Voir mon CV
+          </button>
+          <a className="btn" href="/cv-arsine.pdf" download="CV-Arsine.pdf">
             Télécharger mon CV ↓
           </a>
         </div>
       </div>
+
+      {cv && <CvViewer onClose={() => setCv(false)} />}
     </section>
   )
 }

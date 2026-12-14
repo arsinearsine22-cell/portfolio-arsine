@@ -35,10 +35,8 @@ function About() {
         </h2>
 
         <p className="about-lead">
-          Étudiante en Master 2 Mécatronique à l’École Supérieure Polytechnique
-          d’Antsiranana, je travaille en parallèle comme ingénieure freelance.
-          Mes dossiers couvrent le dimensionnement, la modélisation, la
-          simulation par éléments finis et les plans de définition.
+          Ingénieure concepteur mécanique indépendante, je conçois, dimensionne et
+          valide vos pièces et machines, avec des plans prêts pour la fabrication.
         </p>
         <p className="about-lead">
           Je collabore en français, à distance, avec des bureaux d’étude et des

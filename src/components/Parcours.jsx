@@ -3,10 +3,10 @@ import './Parcours.css'
 const steps = [
   {
     icon: '🎓',
-    title: 'Master 2 Mécatronique',
+    title: 'ingenieur en concepteur Mécanique',
     place: 'École Supérieure Polytechnique d’Antsiranana',
-    date: 'En cours',
-    desc: 'Mécanique, mécatronique, mécanique industrielle et science des matériaux.',
+    date: '2026',
+    desc: 'Concepteur Mécanique, mécanique industrielle et science des matériaux.',
   },
   {
     icon: '🎓',
