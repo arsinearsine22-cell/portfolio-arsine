@@ -35,8 +35,7 @@ function About() {
         </h2>
 
         <p className="about-lead">
-          Ingénieure concepteur mécanique indépendante, je conçois, dimensionne et
-          valide vos pièces et machines, avec des plans prêts pour la fabrication.
+          J'aide les PME industrielles, les ateliers et les bureaux d'études à obtenir des plans de abrication fiables, du cahier de charge a la conception 3D jusqu' à la mise en plan détaillée
         </p>
         <p className="about-lead">
           Je collabore en français, à distance, avec des bureaux d’étude et des
